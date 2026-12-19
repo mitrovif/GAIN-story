@@ -50,7 +50,7 @@
 
   // The same files are published on two sites; a publish on one can lag behind the other (GitHub's deploy step
   // sometimes stalls). Read this site's copy and the other site's, and use whichever is newer.
-  var MIRRORS = ['https://egrisstats.github.io/GAIN-story/dashboard/data/', 'https://mitrovif.github.io/GAIN-story/dashboard/data/'];
+  var MIRRORS = ['https://egrisstats.github.io/GAIN-story/dashboard/data/', 'https://egrisstats.github.io/GAIN-story/dashboard/data/'];
   function freshest(file, stamp) {
     var bases = [PUB.base].concat(location.protocol === 'https:' ? MIRRORS.filter(function (m) { return new URL(m).host !== location.host; }) : []);
     return Promise.all(bases.map(function (b) {

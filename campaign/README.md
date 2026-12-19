@@ -1,7 +1,7 @@
 # GAIN 2026 campaign calendar
 
 Internal page with the post copy and videos for the GAIN 2026 LinkedIn campaign.
-Once this folder is in the repository, it is published at https://mitrovif.github.io/GAIN-story/campaign/
+Once this folder is in the repository, it is published at https://egrisstats.github.io/GAIN-story/campaign/
 
 | Path | What it is |
 |---|---|

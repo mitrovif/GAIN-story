@@ -130,7 +130,7 @@ What decides whether it works:
 - The URL must be `https` and the host must allow being shown inside another page. GitHub Pages does.
 - The public Pages link has no sign-in, so it displays inside the tab. (Sign-in protected pages usually
   don't: the sign-in page refuses to load inside Teams and the tab offers to open the browser instead.)
-- Tab link: `https://mitrovif.github.io/GAIN-story/dashboard/` (or the EGRISS copy's Pages address).
+- Tab link: `https://egrisstats.github.io/GAIN-story/dashboard/` (or the EGRISS copy's Pages address).
 - Anyone in the channel can open the tab; Teams does not add its own access control to a Website tab.
 
 ## Prompt for a dashboard platform
